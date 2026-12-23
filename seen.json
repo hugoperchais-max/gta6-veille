@@ -1,10 +1,31 @@
 {
+ "691c07c557289314": {
+  "title": "GTA 6 Beat Zelda at The Game Awards, but Famitsu Picked Ocarina of Time",
+  "link": "https://www.gtaboom.com/gta-6-beat-zelda-at-the-game-awards-but-famitsu-picked-ocarina-of-time-f7d6",
+  "source": "GTAboom",
+  "weight": 2,
+  "ts": 1797993301.0
+ },
+ "c30e0dd2895dfac8": {
+  "title": "Xbox's December 22 Sign-In Outage Kept Some GTA 6 Players From Launching the Game",
+  "link": "https://www.gtaboom.com/an-xbox-sign-in-outage-kept-some-gta-6-players-out-for-over-six-hours-on-december-22-5cfd",
+  "source": "GTAboom",
+  "weight": 2,
+  "ts": 1797979442.0
+ },
  "e4c4f16e3402398f": {
   "title": "GTA VI moins cher : 5 € de remise sur PS5 et XBOX avec ce code promo Cdiscount ! - Le Parisien",
   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOMFFqUHJua0s1Y2N5OEQzM1FoTktmRUZrRlZXNXRQTE9iczBORXJxTEp2bThBdm9EVkc5Z0xtOGVKYnpXWHplQlI3aVpqX3dIWkFIZVNZU2g0dnZjeVVsX01MaktuZjZwcVZMQV8tZlFlc1VBU0ZiTmpKZlpFZnV6ajRrUGhKa0daNUJWbWR1SG1SR2ZQTEJXdEJQblJKTk5FbjhCTnRmN0xEbmxVRElnT0VyYmtYVEpscFMxMWR4eURuQTUySk5nYWl2eVlyTks4XzFfbWk2TW1vaDR4cDZiSDNzVnlKU19nbFVrWG1yVWZJbnlZUmtNdQ?oc=5",
   "source": "Google News FR",
   "weight": 1,
   "ts": 1797975723.0
+ },
+ "e321bd9a966d413c": {
+  "title": "La mise à jour stable VODKA v0.9.0 pour GTA 6 sur PC a réduit la variance du taux d'images de 91 % et a fixé le seuil de VRAM à 8 Go. - GameGPU",
+  "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOa0tSdldMeFRCUjZtOTNzeDhRQUVtOHBORzB3bHd6Ym5tSTFpVkRLQnJCZk9LVmlfTmphcXRwNUFVNWZXdHBDWWgyc1VNQmhhOGdtNnVibVFWVE01NEtpOGN3ZTNXTkxzRW84dW0tdW5HVnNFbElqeWFJX2tHb1luTWZFVEd6YnJ5S2tuV3MtRHRReEtpVmttMWpOZVpiaE1YREZLcnRuRldSVFVyT0Q0SUNoeG5lNHRibDFKZUJyby1mbHo0RjBhOG9Ec1lhUFpQNjF2amlNeGlaMFc5TWdldg?oc=5",
+  "source": "Google News FR",
+  "weight": 1,
+  "ts": 1797970808.0
  },
  "49143ba7fd26eb57": {
   "title": "Top 2026. Les cinq meilleurs jeux vidéo d’action et de RPG de l’année, en dehors de “GTA VI” - Courrier international",
@@ -40,6 +61,13 @@
   "source": "Google News FR",
   "weight": 1,
   "ts": 1797965312.0
+ },
+ "c28ac7cd2e45e022": {
+  "title": "GTA 6 Online : du crossplay Xbox et PS5, mais aussi un abonnement payant dès le premier jour - Génération NT",
+  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQ0d5VXV1VmdMSnlaQVR1aVBxUHc4dGMtZXBZbEZ0UjFUQVhCMnN0X3FMeklud0ZIZXF0Q0tJMVJJUlRWcnBmUFV2emlEVXFhSnVXblhabERpTC1saGc3aFhCeUF6ZGNPVng3U05fbW5BU2hraGJSLTU0dzN5QW1oU0RjVTZCeHFBVDZtbngwdko2Nnky0gGaAUFVX3lxTE9XSVNSRXR6ZFQ1WnRLWHRpdmZzSkJGeG5VcDd3TEJMSjNUS19MVVFSMTZYUWp4RFN0ZzBObWowQ0lydFdrTUFCcDR5Rm1YcGlFcmhnOUd2dGNTY0JLcjVLdWhhMG1HeE05eXpNNkJYNUkxY1VqSGpDNnBTWTBuWXNXb1RJRUdPbkxNM3diejNoeTZhSVJZbE1Banc?oc=5",
+  "source": "Google News FR",
+  "weight": 1,
+  "ts": 1797965101.0
  },
  "440fca91303ca46b": {
   "title": "Top 10 des meilleurs jeux en monde ouvert à faire après avoir fini GTA 6 : le guide complet - pro-gamer.fr",
@@ -13970,33 +13998,5 @@
   "source": "Google News FR",
   "weight": 1,
   "ts": 1794484371.0
- },
- "a4b734bc5d5c76b3": {
-  "title": "GTA 6 est déjà en rayon avant sa sortie du 19 novembre et la Fnac prédit un « lancement record » - L’Express Franchise",
-  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOS3d4eDlBdHJLZDRmOEJCVm5OZjRDMlpFLXA3MjlGTE03MWQyNHMwTFdxRG5maTdWdndsdU5DVGdLMWtYUUU5bzB5RERpTWcySDNUMVFxWld5SjNYUnFySHlLcmFVaVJ6bG5KbXhPWF9sMjhYTWZJUmJVdVV3R1lLT29ZVTBSRmRRU1oxYndScEg2ajA?oc=5",
-  "source": "Google News FR",
-  "weight": 1,
-  "ts": 1794483730.0
- },
- "e07a824298260bd1": {
-  "title": "GTA 6 est désormais disponible en boîte, que contient-elle ? - Presse-citron",
-  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVFg1OWE0dnp2NW1QS2VHLWxSWVg3dm5UMHBCN1ZNMlotVmFDVWZoSFRNblJ3TkdMc25CLU9zcFBzM21pSWRTUkliVEV4c0V1ZzM2SDlleDkwNkVRWlNYcE53amRRZTd0QkdyRmdBdjRkZDVPdmJucms2X3FLY0hLd0VhR04zRnh3VnNGRFl1SXlVQQ?oc=5",
-  "source": "Google News FR",
-  "weight": 1,
-  "ts": 1794483042.0
- },
- "11c67e78fcff9e0c": {
-  "title": "Rockstar montre GTA 6 à la première personne : vous n’avez jamais rien vu d’aussi réaliste - Journal du Geek",
-  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQT1pmMHN0MzBkRHR4STBwQXFYR055MUpQY21UUFFkYXZaVDlObmowbWUtcTQ3QU1kMUxHVmRiN1RPV1h0bTZSc3lReU1Ib1VaeWZHNjRPQ2pvUkU1dGJabVJXVno3Y0lIXzA5a1BJQkdGUFRFMlRCOHROdVNyWG9femk2RDhoRzZpZ1VqbEZYU2V2bWJHN1oyYnFZbEFoQVYtYS00eDFUZEYzeng4TUFiNQ?oc=5",
-  "source": "Google News FR",
-  "weight": 1,
-  "ts": 1794483028.0
- },
- "91bfafbc0ed616db": {
-  "title": "GTA 6 est en magasin : où le payer moins cher, à J-7 de sa sortie - Numerama",
-  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdElZazJjTWdMTDByZjl2ZlRONnNSQmdSY1VjX2pnS3ZtUl9zbWRsT1dNMlJNbUlGQ2x1eWM3ZEtjaFRHRXVyejY5QWtfZHdheHljd1JXR0tLYURCdkROaUJuSUx6MUdDT2c0ZUhHX1hxdF9SUGRRay1HNEVqVlZ0c2pwZVdKUXk2QkV4dHdMZEI0Y3NfQ2JDdGpkckV1LWJMUHhoaDl2UEVnaWl6Q1dlZXJ3?oc=5",
-  "source": "Google News FR",
-  "weight": 1,
-  "ts": 1794482340.0
  }
 }
